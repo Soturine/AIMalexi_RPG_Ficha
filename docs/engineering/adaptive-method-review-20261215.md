@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://www.w3.org/WAI/test-evaluate/
 - https://agilealliance.org/glossary/atdd/
+
+## Narrow maintenance qualification (NOT_RUN)
+
+Inspect upstream attribution and implemented rule/export functions before making any change. A fictitious character with independently derived values should retain field values and edition-specific calculations after permitted save/export/import; alternative display layouts pass if the same documented data and interactions survive. Missing field or unsupported edition must remain explicit rather than invent a rule. Use native browser walkthrough and independent calculation/round-trip evidence as applicable. Preserve scope and authorship; no universal RPG engine or edition conversion introduced. [W3C WAI](https://www.w3.org/WAI/test-evaluate/).
